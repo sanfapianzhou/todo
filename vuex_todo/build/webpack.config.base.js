@@ -14,12 +14,6 @@ const config = {
   module: { // 因为webpack只能处理js文件,且只识别ES5的语法
     rules: [ // 所以针对不同类型的文件,我们定义不同的识别规则,最终目的都是打包成js文件
       {
-        test: /\.(vue|js|jsx)$/,
-        loader: 'eslint-loader',
-        exclude: /node_modules/,
-        enforce: 'pre'
-      },
-      {
         test: /\.vue$/,
         loader: 'vue-loader', // 处理.vue文件
         options: createVueLoaderOptions(isDev)

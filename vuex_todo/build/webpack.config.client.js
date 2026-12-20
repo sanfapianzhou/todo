@@ -84,13 +84,13 @@ if (isDev){
       ]
     },
     optimization: {
-      splitChunk: {
+      splitChunks: {
         chunks: 'all'
       },
       runtimeChunk: true
     },
     plugins: defaltPluins.concat([
-      new ExtractPlugin('styles.[contentHash:8].css') // 定义打包分离出的css文件名
+      new ExtractPlugin('styles.[chunkhash:8].css') // 定义打包分离出的css文件名
       // new webpack.optimize.CommonsChunkPlugin({ // 定义静态文件打包
       //   name: 'vendor'
       // }),
